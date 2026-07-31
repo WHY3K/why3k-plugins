@@ -75,6 +75,19 @@
   }
   window.addEventListener('pageshow', toTop);
 
+  /* メインサイトは帰りの演出（白から明ける＋軌道の減速）を戻りフラグで判断する。
+     同じドメインなので sessionStorage はあちらでも読める。 */
+  function markBack() {
+    try { sessionStorage.setItem('w3kBack', '1'); } catch (_) {}
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('a.home-link'), function (a) {
+    a.addEventListener('click', function (e) {
+      /* 新しいタブで開くときはこのページに留まるので立てない */
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      markBack();
+    });
+  });
+
   var b = document.getElementById('histBack');
   var f = document.getElementById('histFwd');
   if (!b || !f) return;
@@ -110,7 +123,7 @@
   b.addEventListener('click', function () {
     var go = function () {
       if (canBack()) { history.back(); }
-      else { window.location.href = 'https://why3k.github.io/?t=20260709w'; }
+      else { markBack(); window.location.href = 'https://why3k.github.io/?t=20260731a'; }
     };
     if (reduceMotion()) { go(); return; }
     pt.classList.add('in');
