@@ -512,3 +512,36 @@ html, body { overflow-x: hidden; overflow-x: clip; overscroll-behavior-x: none; 
 .warp.in { visibility: visible; opacity: 1; transition: opacity .28s ease; }
 .warp.cover { visibility: visible; opacity: 1; }
 .warp.out { visibility: visible; opacity: 0 !important; transition: opacity .24s ease; }
+
+/* ---------- PianoRollSpace の見本（ピアノロール＋縦線＋space） ---------- */
+.prs-roll { display: block; width: 100%; height: auto; }
+.prs-roll .prs-play { animation: prsPlay 4.8s linear infinite; opacity: 0; }
+@keyframes prsPlay {
+  0%, 22%  { transform: translateX(0); opacity: 0; }
+  24%      { transform: translateX(0); opacity: 1; }
+  88%      { transform: translateX(178px); opacity: 1; }
+  90%,100% { transform: translateX(178px); opacity: 0; }
+}
+.prs-key {
+  display: flex; align-items: center; justify-content: center; gap: 14px;
+  padding: 14px 16px 18px; border-top: 1px solid #1d1d23;
+}
+.prs-key .kc {
+  display: inline-block; min-width: 150px; text-align: center;
+  padding: 7px 14px; border-radius: 8px;
+  background: #1f1f25; border: 1px solid #34343d; border-bottom-width: 3px;
+  color: #c9c9d1; font-family: var(--mono); font-size: 12px; letter-spacing: .14em;
+  animation: prsKey 4.8s linear infinite;
+}
+@keyframes prsKey {
+  0%, 18%   { transform: translateY(0); border-bottom-width: 3px; }
+  20%, 24%  { transform: translateY(2px); border-bottom-width: 1px; background: #2a2a31; }
+  26%, 100% { transform: translateY(0); border-bottom-width: 3px; }
+}
+.prs-key .kl { color: #33d15e; font-size: 12.5px; font-weight: 700; letter-spacing: .04em; }
+.plugin-card .thumb.prs-thumb { padding: 0; background: #0b0b0d; }
+.plugin-card .thumb.prs-thumb svg { display: block; width: 100%; height: auto; }
+@media (prefers-reduced-motion: reduce) {
+  .prs-roll .prs-play, .prs-key .kc { animation: none; }
+  .prs-roll .prs-play { opacity: 1; }
+}

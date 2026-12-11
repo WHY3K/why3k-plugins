@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PianoRollSpace — WHY3K PLUGINS</title>
+<meta name="description" content="A Mac app that lets the Space bar play from the marker you placed in Ableton Live's piano roll. Free.">
+<link rel="canonical" href="https://why3k.github.io/why3k-plugins/pianorollspace.en.html">
+<link rel="alternate" hreflang="ja" href="https://why3k.github.io/why3k-plugins/pianorollspace.html">
+<link rel="alternate" hreflang="en" href="https://why3k.github.io/why3k-plugins/pianorollspace.en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WHY3K PLUGINS">
+<meta property="og:title" content="PianoRollSpace — WHY3K PLUGINS">
+<meta property="og:description" content="Press Space to play from the marker in Ableton Live's piano roll. Mac app, free.">
+<meta property="og:url" content="https://why3k.github.io/why3k-plugins/pianorollspace.en.html">
+<meta property="og:image" content="https://why3k.github.io/why3k-plugins/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/style.css?v=20261211a">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.en.html?t=20261211a">WHY3K <span>PLUGINS</span></a>
+    <nav class="nav">
+      <a href="index.en.html?t=20261211a#plugins">Plugins</a>
+      <a href="index.en.html?t=20261211a#about">About</a>
+      <a href="pianorollspace.en.html?t=20261211a">PianoRollSpace</a>
+      <a class="lang-switch" href="pianorollspace.html?t=20261211a" lang="ja" hreflang="ja">日本語</a>
+      <a class="home-link" href="https://why3k.github.io/?t=20261211a">← HOME</a>
+    </nav>
+    <div class="hist">
+      <button class="hb" id="histBack" aria-label="Back" disabled>←</button>
+      <button class="hb" id="histFwd" aria-label="Forward" disabled>→</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap crumb">
+  <a href="index.en.html?t=20261211a">Home</a> / PianoRollSpace
+</div>
+
+<section class="hero" style="padding-top:36px;">
+  <div class="wrap hero-grid">
+    <div class="stagger">
+      <span class="eyebrow">Mac app · Ableton Live 12 · Free</span>
+      <h1>PianoRollSpace</h1>
+      <p class="lead">Click in the piano roll to place the marker, press Space, and playback starts right there. Out of the box, Ableton only plays from the position in the Arrangement above.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://github.com/WHY3K/why3k-plugins/releases/download/pianorollspace-v1.0.8/PianoRollSpace_v1.0.8.dmg">
+          Download <small>dmg · v1.0.8</small>
+        </a>
+        <a class="btn btn-ghost" href="#howto">How to use</a>
+      </div>
+      <p class="hero-meta">Free · macOS 14 or later (Apple silicon / Intel) · Ableton Live 12</p>
+    </div>
+
+    <div class="device prs-device reveal" data-reveal="right" aria-hidden="true">
+      <div class="titlebar">
+        <span class="dots"><i></i><i></i><i></i></span>
+        <span class="win-title">piano roll</span>
+      </div>
+      <svg class="prs-roll" viewBox="0 0 400 236" role="img">
+        
+        <rect x="0" y="0" width="400" height="22" fill="#141418"/>
+        <g fill="#6c6c76" font-family="SFMono-Regular, Menlo, monospace" font-size="10">
+          <text x="48" y="15">1</text><text x="132" y="15">2</text><text x="216" y="15">3</text><text x="300" y="15">4</text>
+        </g>
+        
+        <g>
+          <rect x="0" y="22" width="44" height="214" fill="#d9d9de"/>
+          <g fill="#1a1a1f">
+            <rect x="0" y="46" width="28" height="24"/><rect x="0" y="94" width="28" height="24"/><rect x="0" y="142" width="28" height="24"/><rect x="0" y="214" width="28" height="22"/>
+          </g>
+          <g stroke="#9a9aa3" stroke-width="1">
+            <line x1="0" y1="190" x2="44" y2="190"/>
+          </g>
+        </g>
+        
+        <rect x="44" y="22" width="356" height="214" fill="#101013"/>
+        <g stroke="#1d1d23" stroke-width="1">
+          <line x1="44" y1="46" x2="400" y2="46"/><line x1="44" y1="70" x2="400" y2="70"/><line x1="44" y1="94" x2="400" y2="94"/>
+          <line x1="44" y1="118" x2="400" y2="118"/><line x1="44" y1="142" x2="400" y2="142"/><line x1="44" y1="166" x2="400" y2="166"/>
+          <line x1="44" y1="190" x2="400" y2="190"/><line x1="44" y1="214" x2="400" y2="214"/>
+        </g>
+        <g stroke="#26262e" stroke-width="1">
+          <line x1="86" y1="22" x2="86" y2="236"/><line x1="128" y1="22" x2="128" y2="236"/><line x1="170" y1="22" x2="170" y2="236"/>
+          <line x1="212" y1="22" x2="212" y2="236"/><line x1="254" y1="22" x2="254" y2="236"/><line x1="296" y1="22" x2="296" y2="236"/>
+          <line x1="338" y1="22" x2="338" y2="236"/><line x1="380" y1="22" x2="380" y2="236"/>
+        </g>
+        <g stroke="#3a3a44" stroke-width="1">
+          <line x1="128" y1="0" x2="128" y2="236"/><line x1="212" y1="0" x2="212" y2="236"/><line x1="296" y1="0" x2="296" y2="236"/>
+        </g>
+        
+        <g fill="#cfcfd6">
+          <rect x="50" y="143" width="34" height="22" rx="2"/><rect x="92" y="119" width="34" height="22" rx="2"/>
+          <rect x="134" y="95" width="70" height="22" rx="2"/><rect x="218" y="119" width="34" height="22" rx="2"/>
+          <rect x="260" y="71" width="76" height="22" rx="2"/><rect x="344" y="95" width="52" height="22" rx="2"/>
+          <rect x="176" y="167" width="62" height="22" rx="2"/>
+        </g>
+        
+        <g class="prs-marker">
+          <line x1="218" y1="22" x2="218" y2="236" stroke="#ffffff" stroke-width="1.5"/>
+          <path d="M212 22 L224 22 L218 30 Z" fill="#ffffff"/>
+        </g>
+        
+        <line class="prs-play" x1="218" y1="0" x2="218" y2="236" stroke="#33d15e" stroke-width="2"/>
+      </svg>
+      <div class="prs-key"><span class="kc">space</span><span class="kl">from the marker ▶</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-soft">
+  <div class="wrap">
+    <div class="features stagger">
+      <div class="card">
+        <div class="ico">▶</div>
+        <h3>Play from the marker</h3>
+        <p>One press of Space plays from the marker in the piano roll — for Arrangement clips and Session clips alike.</p>
+      </div>
+      <div class="card">
+        <div class="ico">␣</div>
+        <h3>Stopping works as usual</h3>
+        <p>Space while playing, or after clicking in the Arrangement, behaves exactly like Ableton normally does.</p>
+      </div>
+      <div class="card">
+        <div class="ico">◐</div>
+        <h3>Any zoom, any theme</h3>
+        <p>Tested at every zoom level from 50% to 200% in 1% steps, with all the built-in themes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap doc">
+
+    <h2 id="howto">Installing</h2>
+    <h3>1. Open the dmg and drag the app to Applications</h3>
+    <p>Open <code>PianoRollSpace_v1.0.8.dmg</code>. The window shows the steps: drag the app on the left onto “Applications” on the right.</p>
+
+    <h3>2. The first time only: “Open Anyway”</h3>
+    <p>This is an independent app without an Apple Developer ID, so macOS warns you the first time you open it. Click “Done”, then go to System Settings → Privacy &amp; Security and click “Open Anyway” near the bottom.</p>
+    <div class="note">
+      <strong>Don’t click “Move to Trash”</strong>
+      That button is in the warning dialog and deletes the app.
+    </div>
+
+    <h3>3. Grant the permissions the setup window asks for</h3>
+    <p>A setup window appears. Use its buttons to turn on PianoRollSpace under <strong>Accessibility</strong> and <strong>Screen Recording</strong>. When everything is in place it says it’s ready.</p>
+    <div class="note">
+      <strong>Why these permissions</strong>
+      Accessibility: to receive the Space key and click the ruler. Screen Recording: to find the marker on Ableton’s screen. The screen is only read to find the marker — nothing is saved or sent anywhere.
+    </div>
+
+    <h3>4. Select PianoRollSpace in Ableton</h3>
+    <p>Restart Ableton, open Settings (⌘ + ,) → Link, Tempo &amp; MIDI, and choose <strong>PianoRollSpace</strong> in an empty Control Surface slot (leave Input / Output as None). The app installs the part Ableton needs automatically.</p>
+
+    <h2>Using it</h2>
+    <ul>
+      <li>Click in the piano roll to place the marker → <strong>Space</strong> plays from there</li>
+      <li>Space while playing → stops, as usual</li>
+      <li>Space after clicking in the Arrangement above → as usual</li>
+      <li>Space after dragging a selection in the piano roll → the app stays out of the way (normal Ableton Space)</li>
+      <li>Piano icon in the menu bar → connection and permission status, On / Off, Quit</li>
+    </ul>
+    <div class="note">
+      <strong>If the icon turns into ⚠</strong>
+      When the Mac is extremely busy, the app stops listening for Space so the whole Mac doesn’t freeze. Space then works normally. Quit from the menu and open the app again to resume.
+    </div>
+
+    <h2>Requirements</h2>
+    <table class="spec">
+      <tr><th>OS</th><td>macOS 14 or later (Apple silicon / Intel). Not available for Windows</td></tr>
+      <tr><th>Software</th><td>Ableton Live 12</td></tr>
+      <tr><th>Views</th><td>Piano roll of Arrangement clips and Session clips</td></tr>
+      <tr><th>Version</th><td>v1.0.8</td></tr>
+      <tr><th>Price</th><td>Free</td></tr>
+    </table>
+
+    <div class="note">
+      <strong>Troubleshooting</strong>
+      With a custom theme whose keys or marker are almost the same color as the background, the marker can’t be found and Space works normally. After updating Ableton, restart Ableton once to be safe.
+    </div>
+
+    <h2>Changelog</h2>
+    <table class="spec">
+      <tr><th>v1.0.8<br><span style="font-weight:400;">2026-12-09</span></th>
+          <td>First public release. The menu bar icon turns into ⚠ when the app stops listening because the Mac is busy.</td></tr>
+    </table>
+
+    <div class="download-band">
+      <div>
+        <h3>Download PianoRollSpace</h3>
+        <p>dmg · v1.0.8 · Free</p>
+      </div>
+      <a class="btn btn-primary" href="https://github.com/WHY3K/why3k-plugins/releases/download/pianorollspace-v1.0.8/PianoRollSpace_v1.0.8.dmg">
+        Download <small>dmg</small>
+      </a>
+    </div>
+
+    <p style="font-size:13.5px; color:var(--ink-soft);">
+      * Please don’t redistribute or sell. An independent app, not affiliated with Ableton. Made by WHY3K
+    </p>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="yr"></span> WHY3K</span>
+    <span><a href="index.en.html?t=20261211a">Home</a> · <a href="countuptimer.en.html?t=20261211a">CountUpTimer</a> · <a href="pianorollspace.en.html?t=20261211a">PianoRollSpace</a></span>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<script src="assets/scroll.js?v=20260731a" defer></script>
+</body>
+</html>

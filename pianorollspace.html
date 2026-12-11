@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PianoRollSpace — WHY3K PLUGINS</title>
+<meta name="description" content="Ableton Live のピアノロールに置いた縦線から、スペースで再生できるようにする Mac アプリ。無料。">
+<link rel="canonical" href="https://why3k.github.io/why3k-plugins/pianorollspace.html">
+<link rel="alternate" hreflang="ja" href="https://why3k.github.io/why3k-plugins/pianorollspace.html">
+<link rel="alternate" hreflang="en" href="https://why3k.github.io/why3k-plugins/pianorollspace.en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WHY3K PLUGINS">
+<meta property="og:title" content="PianoRollSpace — WHY3K PLUGINS">
+<meta property="og:description" content="Ableton Live のピアノロールに置いた縦線から、スペースで再生。Mac アプリ・無料。">
+<meta property="og:url" content="https://why3k.github.io/why3k-plugins/pianorollspace.html">
+<meta property="og:image" content="https://why3k.github.io/why3k-plugins/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/style.css?v=20261211a">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html?t=20261211a">WHY3K <span>PLUGINS</span></a>
+    <nav class="nav">
+      <a href="index.html?t=20261211a#plugins">プラグイン</a>
+      <a href="index.html?t=20261211a#about">このサイトについて</a>
+      <a href="pianorollspace.html?t=20261211a">PianoRollSpace</a>
+      <a class="lang-switch" href="pianorollspace.en.html?t=20261211a" lang="en" hreflang="en">EN</a>
+      <a class="home-link" href="https://why3k.github.io/?t=20261211a">← HOME</a>
+    </nav>
+    <div class="hist">
+      <button class="hb" id="histBack" aria-label="前のページへ" disabled>←</button>
+      <button class="hb" id="histFwd" aria-label="次のページへ" disabled>→</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap crumb">
+  <a href="index.html?t=20261211a">Home</a> / PianoRollSpace
+</div>
+
+<!-- ===== ヒーロー ===== -->
+<section class="hero" style="padding-top:36px;">
+  <div class="wrap hero-grid">
+    <div class="stagger">
+      <span class="eyebrow">Mac アプリ · Ableton Live 12 · Free</span>
+      <h1>PianoRollSpace</h1>
+      <p class="lead"><span class="nb">ピアノロールをクリックして縦線を置き、</span><span class="nb">スペースを押すと、</span><span class="nb">その縦線の所から再生されます。</span><span class="nb">Ableton は本来、</span><span class="nb">上のアレンジメントの位置からしか</span><span class="nb">再生できません。</span></p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://github.com/WHY3K/why3k-plugins/releases/download/pianorollspace-v1.0.8/PianoRollSpace_v1.0.8.dmg">
+          ダウンロード <small>dmg · v1.0.8</small>
+        </a>
+        <a class="btn btn-ghost" href="#howto">使い方を見る</a>
+      </div>
+      <p class="hero-meta">無料 · macOS 14 以降（Apple シリコン / Intel）· Ableton Live 12</p>
+    </div>
+
+    <div class="device prs-device reveal" data-reveal="right" aria-hidden="true">
+      <div class="titlebar">
+        <span class="dots"><i></i><i></i><i></i></span>
+        <span class="win-title">piano roll</span>
+      </div>
+      <svg class="prs-roll" viewBox="0 0 400 236" role="img">
+        <!-- 目盛り -->
+        <rect x="0" y="0" width="400" height="22" fill="#141418"/>
+        <g fill="#6c6c76" font-family="SFMono-Regular, Menlo, monospace" font-size="10">
+          <text x="48" y="15">1</text><text x="132" y="15">2</text><text x="216" y="15">3</text><text x="300" y="15">4</text>
+        </g>
+        <!-- 鍵盤 -->
+        <g>
+          <rect x="0" y="22" width="44" height="214" fill="#d9d9de"/>
+          <g fill="#1a1a1f">
+            <rect x="0" y="46" width="28" height="24"/><rect x="0" y="94" width="28" height="24"/><rect x="0" y="142" width="28" height="24"/><rect x="0" y="214" width="28" height="22"/>
+          </g>
+          <g stroke="#9a9aa3" stroke-width="1">
+            <line x1="0" y1="190" x2="44" y2="190"/>
+          </g>
+        </g>
+        <!-- 格子 -->
+        <rect x="44" y="22" width="356" height="214" fill="#101013"/>
+        <g stroke="#1d1d23" stroke-width="1">
+          <line x1="44" y1="46" x2="400" y2="46"/><line x1="44" y1="70" x2="400" y2="70"/><line x1="44" y1="94" x2="400" y2="94"/>
+          <line x1="44" y1="118" x2="400" y2="118"/><line x1="44" y1="142" x2="400" y2="142"/><line x1="44" y1="166" x2="400" y2="166"/>
+          <line x1="44" y1="190" x2="400" y2="190"/><line x1="44" y1="214" x2="400" y2="214"/>
+        </g>
+        <g stroke="#26262e" stroke-width="1">
+          <line x1="86" y1="22" x2="86" y2="236"/><line x1="128" y1="22" x2="128" y2="236"/><line x1="170" y1="22" x2="170" y2="236"/>
+          <line x1="212" y1="22" x2="212" y2="236"/><line x1="254" y1="22" x2="254" y2="236"/><line x1="296" y1="22" x2="296" y2="236"/>
+          <line x1="338" y1="22" x2="338" y2="236"/><line x1="380" y1="22" x2="380" y2="236"/>
+        </g>
+        <g stroke="#3a3a44" stroke-width="1">
+          <line x1="128" y1="0" x2="128" y2="236"/><line x1="212" y1="0" x2="212" y2="236"/><line x1="296" y1="0" x2="296" y2="236"/>
+        </g>
+        <!-- 音符 -->
+        <g fill="#cfcfd6">
+          <rect x="50" y="143" width="34" height="22" rx="2"/><rect x="92" y="119" width="34" height="22" rx="2"/>
+          <rect x="134" y="95" width="70" height="22" rx="2"/><rect x="218" y="119" width="34" height="22" rx="2"/>
+          <rect x="260" y="71" width="76" height="22" rx="2"/><rect x="344" y="95" width="52" height="22" rx="2"/>
+          <rect x="176" y="167" width="62" height="22" rx="2"/>
+        </g>
+        <!-- 置いた縦線（三角つき） -->
+        <g class="prs-marker">
+          <line x1="218" y1="22" x2="218" y2="236" stroke="#ffffff" stroke-width="1.5"/>
+          <path d="M212 22 L224 22 L218 30 Z" fill="#ffffff"/>
+        </g>
+        <!-- 再生の線：縦線から右へ -->
+        <line class="prs-play" x1="218" y1="0" x2="218" y2="236" stroke="#33d15e" stroke-width="2"/>
+      </svg>
+      <div class="prs-key"><span class="kc">space</span><span class="kl">縦線の所から ▶</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 特徴 ===== -->
+<section class="section-soft">
+  <div class="wrap">
+    <div class="features stagger">
+      <div class="card">
+        <div class="ico">▶</div>
+        <h3>縦線の所から再生</h3>
+        <p><span class="nb">ピアノロールに置いた縦線の位置から</span><span class="nb">スペース1回で鳴ります。</span><span class="nb">アレンジメントのクリップでも、</span><span class="nb">セッションのクリップでも。</span></p>
+      </div>
+      <div class="card">
+        <div class="ico">␣</div>
+        <h3>止めるのはいつも通り</h3>
+        <p><span class="nb">再生中のスペース、</span><span class="nb">アレンジメントをクリックしたあとのスペースは、</span><span class="nb">Ableton のいつもの動きのままです。</span></p>
+      </div>
+      <div class="card">
+        <div class="ico">◐</div>
+        <h3>表示の大きさ・テーマを問わない</h3>
+        <p><span class="nb">表示 50〜200% を 1% ずつ、</span><span class="nb">標準のテーマを全部試して</span><span class="nb">確かめています。</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 本文 ===== -->
+<section>
+  <div class="wrap doc">
+
+    <h2 id="howto">入れ方</h2>
+    <h3>1. dmg を開いて、アプリケーションへドラッグ</h3>
+    <p><span class="nb">ダウンロードした <code>PianoRollSpace_v1.0.8.dmg</code> を開くと、</span><span class="nb">窓に入れ方が出ます。</span><span class="nb">左のアプリを右の「アプリケーション」へドラッグします。</span></p>
+
+    <h3>2. 最初の1回だけ「このまま開く」</h3>
+    <p><span class="nb">Apple の開発者登録をしていない個人製作のアプリなので、</span><span class="nb">最初に開くときだけ「開いていません」という警告が出ます。</span><span class="nb">「完了」を押してから、</span><span class="nb">システム設定 → プライバシーとセキュリティ の下の方にある</span><span class="nb">「このまま開く」を押します。</span></p>
+    <div class="note">
+      <strong>「ゴミ箱に入れる」は押さないでください</strong>
+      警告の窓にあるボタンです。押すとアプリが消えます。
+    </div>
+
+    <h3>3. アプリの説明画面のとおりに許可する</h3>
+    <p><span class="nb">開くと説明画面が出ます。</span><span class="nb">画面のボタンから、</span><span class="nb"><strong>アクセシビリティ</strong>と</span><span class="nb"><strong>画面収録</strong>で</span><span class="nb">PianoRollSpace をオンにします。</span><span class="nb">そろうと「準備ができました」と出ます。</span></p>
+    <div class="note">
+      <strong>許可をなぜ使うか</strong>
+      アクセシビリティ＝スペースキーを受け取り、目盛りをクリックするため。画面収録＝Ableton の画面から縦線の位置を探すため。画面は縦線を探すためだけに読み、保存も送信もしません。
+    </div>
+
+    <h3>4. Ableton で PianoRollSpace を選ぶ</h3>
+    <p><span class="nb">Ableton を開き直し、</span><span class="nb">設定（⌘ + ,）→ Link, Tempo &amp; MIDI → Control Surface の空いている欄で</span><span class="nb"><strong>PianoRollSpace</strong> を選びます</span><span class="nb">（Input / Output は None のまま）。</span><span class="nb">Ableton に入れる部品は、</span><span class="nb">アプリが自動で置きます。</span></p>
+
+    <h2>使い方</h2>
+    <ul>
+      <li>ピアノロールをクリックして縦線を置く → <strong>スペース</strong>で、その縦線の所から再生</li>
+      <li>再生中のスペース → いつも通り止まる</li>
+      <li>上のアレンジメントをクリックしたあとのスペース → いつも通り</li>
+      <li>ピアノロールで範囲をドラッグしたあとのスペース → アプリは何もしない（Ableton のいつものスペース）</li>
+      <li>メニューバーのピアノのアイコン → Ableton とつながっているか・許可がそろっているかの確認、オン / オフ、終了</li>
+    </ul>
+    <div class="note">
+      <strong>アイコンが ⚠ になったとき</strong>
+      Mac がとても重いと、Mac 全体が固まらないよう、アプリがスペースの受け取りを止めます。そのあいだは普通のスペースになります。メニューから終了して、もう一度開くと戻ります。
+    </div>
+
+    <h2>動作環境</h2>
+    <table class="spec">
+      <tr><th>OS</th><td>macOS 14 以降（Apple シリコン / Intel）。Windows は非対応</td></tr>
+      <tr><th>必要ソフト</th><td>Ableton Live 12</td></tr>
+      <tr><th>ビュー</th><td>アレンジメントのクリップ・セッションのクリップのピアノロール</td></tr>
+      <tr><th>バージョン</th><td>v1.0.8</td></tr>
+      <tr><th>料金</th><td>無料</td></tr>
+    </table>
+
+    <div class="note">
+      <strong>うまくいかないとき</strong>
+      自作のテーマで、鍵盤や縦線の色が背景とほとんど同じだと縦線を見つけられず、普通のスペースになります。Ableton をアップデートしたあとは、念のため Ableton を開き直してください。
+    </div>
+
+    <h2>更新履歴</h2>
+    <table class="spec">
+      <tr><th>v1.0.8<br><span style="font-weight:400;">2026-12-09</span></th>
+          <td>公開版。Mac が重くてスペースの受け取りを止めたとき、メニューバーのアイコンを ⚠ にして分かるようにしました。</td></tr>
+    </table>
+
+    <!-- ダウンロード帯 -->
+    <div class="download-band">
+      <div>
+        <h3>PianoRollSpace をダウンロード</h3>
+        <p>dmg · v1.0.8 · 無料</p>
+      </div>
+      <a class="btn btn-primary" href="https://github.com/WHY3K/why3k-plugins/releases/download/pianorollspace-v1.0.8/PianoRollSpace_v1.0.8.dmg">
+        ダウンロード <small>dmg</small>
+      </a>
+    </div>
+
+    <p style="font-size:13.5px; color:var(--ink-soft);">
+      ※ 再配布・販売はご遠慮ください。Ableton 社とは関係のない個人製作のアプリです。制作：WHY3K
+    </p>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="yr"></span> WHY3K</span>
+    <span><a href="index.html?t=20261211a">Home</a> · <a href="countuptimer.html?t=20261211a">CountUpTimer</a> · <a href="pianorollspace.html?t=20261211a">PianoRollSpace</a></span>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<script src="assets/scroll.js?v=20260731a" defer></script>
+</body>
+</html>
